@@ -1,0 +1,15 @@
+/venv/
+/data/raw/
+/data/processed/
+/models/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.vscode/
+.idea/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+temp_audio.wav
+*.log
