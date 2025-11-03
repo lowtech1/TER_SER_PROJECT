@@ -1,3 +1,16 @@
+# 🎙️ SER_TER_PROJECT — Speech & Text Emotion Recognition
+
+## 🧠 Giới thiệu
+**SER_TER_PROJECT** là dự án nhận dạng cảm xúc từ **giọng nói (Speech)** và **văn bản (Text)** bằng cách áp dụng các kỹ thuật **học sâu (Deep Learning)**.  
+Dự án hướng đến mục tiêu xây dựng hệ thống có khả năng **phân loại cảm xúc con người** dựa trên:
+- 🎵 Âm thanh: sử dụng dataset **RAVDESS**
+- 💬 Văn bản tiếng Việt: sử dụng dataset **UIT-VSFC**
+
+Dự án bao gồm toàn bộ quy trình: **thu thập dữ liệu → tiền xử lý → huấn luyện mô hình → triển khai ứng dụng real-time**.
+
+---
+## 📁 Cấu trúc thư mục
+```bash
 SER_TER_PROJECT/
 ├── data/
 │   ├── raw/
